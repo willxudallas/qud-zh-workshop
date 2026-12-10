@@ -1,4 +1,10 @@
 # 卡德洞窟简体中文化
+
+> **Diaspora DLC（游戏 2.0.213）适配版**
+>
+> 本 fork 的 `main` 分支与原仓库相同，仍是 2.0.212 版。如果你玩的是 Steam `diaspora` 测试分支（2.0.213，含 Diaspora DLC），请到本仓库的 **[Releases 页面](https://github.com/willxudallas/qud-zh-workshop/releases/latest)** 下载 `qud-zh-diaspora-版本号.zip`，不要用绿色「Code」按钮下载。
+>
+> 安装方法：解压后把里面的 `Coq_zh_Ehekatl` 文件夹整个复制到游戏的 Mods 文件夹，在游戏里停用创意工坊版的汉化，再启用「卡德洞窟简体中文化（Diaspora 适配版）」。详细说明见 [`diaspora-port` 分支的 README](https://github.com/willxudallas/qud-zh-workshop/tree/diaspora-port#readme)。问题反馈：[Issues](https://github.com/willxudallas/qud-zh-workshop/issues)。
 <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/413edd6b-f878-4873-8592-5d4f35c5cb34" />
 只适用于本地化实验分支lang-experimental，请将游戏版本切换到该分支。
 
